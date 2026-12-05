@@ -20,10 +20,10 @@
     }
   },
   "failures": {
-    "Pararius": 104,
-    "Huurwoningen.nl": 104,
-    "Funda": 104,
+    "Pararius": 105,
+    "Huurwoningen.nl": 105,
+    "Funda": 105,
     "Kamernet": 0,
-    "123Wonen": 0
+    "123Wonen": 1
   }
 }
