@@ -17,13 +17,19 @@
       "firstSeen": "2026-11-15T16:31:05.992Z",
       "price": 900,
       "title": "Nieuw"
+    },
+    "https://kamernet.nl/huren/appartement-apeldoorn/prinsengang/appartement-2427194": {
+      "source": "Kamernet",
+      "firstSeen": "2026-12-21T15:21:36.830Z",
+      "price": 900,
+      "title": "Nieuw"
     }
   },
   "failures": {
-    "Pararius": 150,
-    "Huurwoningen.nl": 150,
-    "Funda": 150,
-    "Kamernet": 25,
+    "Pararius": 151,
+    "Huurwoningen.nl": 151,
+    "Funda": 151,
+    "Kamernet": 0,
     "123Wonen": 0
   }
 }
