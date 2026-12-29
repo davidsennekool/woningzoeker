@@ -23,12 +23,18 @@
       "firstSeen": "2026-12-21T15:21:36.830Z",
       "price": 900,
       "title": "Nieuw"
+    },
+    "https://www.123wonen.nl/huur/apeldoorn/appartement/marktplein-5194-1": {
+      "source": "123Wonen",
+      "firstSeen": "2026-12-29T21:50:11.046Z",
+      "price": 826,
+      "title": "marktplein"
     }
   },
   "failures": {
-    "Pararius": 183,
-    "Huurwoningen.nl": 183,
-    "Funda": 183,
+    "Pararius": 184,
+    "Huurwoningen.nl": 184,
+    "Funda": 184,
     "Kamernet": 0,
     "123Wonen": 0
   }
